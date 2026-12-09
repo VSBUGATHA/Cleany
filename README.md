@@ -1,12 +1,19 @@
+<p align="right">
+  <a href="https://vsbugatha.github.io/Cleany/#support">
+    <img alt="Support me by buying me a coffee" src="https://img.shields.io/badge/%E2%98%95%20Support%20me%20by%20buying%20me%20a%20coffee%20%E2%99%A5-f5c451?style=for-the-badge&labelColor=261e14">
+  </a>
+</p>
+
 <p align="center">
-  <img src="src/Priexo/Assets/priexo.png" width="96" alt="Cleany logo">
+  <img src="assets/cleany-icon.png" width="96" alt="Cleany logo">
 </p>
 
 <h1 align="center">Cleany</h1>
 
 <p align="center">
   <b>28-method disk &amp; memory cleaner powered by the Priexo engine.</b><br>
-  See what's eating your space in plain English, and clean safely across Windows, macOS, and Linux.
+  See what's eating your space in plain English, and clean safely across Windows, macOS, and Linux.<br>
+  <a href="https://vsbugatha.github.io/Cleany/">🌐 Project Page</a> · <a href="https://github.com/VSBUGATHA/Cleany/releases/tag/v0.1.5">⬇️ Download v0.1.5</a>
 </p>
 
 <p align="center">
@@ -124,6 +131,16 @@ tests/Priexo.DesktopChecks/  Desktop lifecycle verification
 installer/                   Windows Inno Setup script (cleany.iss)
 packaging/                   Windows MSIX manifest & build helper
 ```
+
+## ☕ Support Cleany ♥
+
+- **PayPal:** [https://www.paypal.me/bvsnarayana](https://www.paypal.me/bvsnarayana)
+
+**OR**
+
+<p>
+  <img src="assets/qr.png" width="240" alt="Scan to pay with any UPI app">
+</p>
 
 ## License
 
