@@ -17,6 +17,7 @@
 </p>
 
 <p align="center">
+  <img alt="Publisher: PRIEXO" src="https://img.shields.io/badge/Publisher-PRIEXO-f2c14e?labelColor=18181b">
   <img alt="28 Cleanup Methods" src="https://img.shields.io/badge/Cleanup%20Methods-28-10b981?labelColor=18181b">
   <img alt="Windows 10 & 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-f4f4f5?labelColor=18181b">
   <img alt="macOS arm64 & x64" src="https://img.shields.io/badge/macOS-arm64%20%7C%20x64-f4f4f5?labelColor=18181b">
