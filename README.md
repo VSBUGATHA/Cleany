@@ -13,17 +13,32 @@
 <p align="center">
   <b>28-method disk &amp; memory cleaner powered by the Priexo engine.</b><br>
   See what's eating your space in plain English, and clean safely across Windows, macOS, and Linux.<br>
-  <a href="https://vsbugatha.github.io/Cleany/">🌐 Project Page</a> · <a href="https://github.com/VSBUGATHA/Cleany/releases/tag/v0.1.5">⬇️ Download v0.1.5</a>
+  <a href="https://vsbugatha.github.io/Cleany/">🌐 Project Page</a> · <a href="https://github.com/VSBUGATHA/Cleany/releases/tag/v0.2.0">⬇️ Download v0.2.0</a>
 </p>
 
 <p align="center">
   <img alt="Publisher: PRIEXO" src="https://img.shields.io/badge/Publisher-PRIEXO-f2c14e?labelColor=18181b">
+  <img alt="Platinum+ Optimizer & Cleaner" src="https://img.shields.io/badge/Platinum%2B-Optimizer%20%26%20Cleaner-ec4899?labelColor=18181b">
   <img alt="28 Cleanup Methods" src="https://img.shields.io/badge/Cleanup%20Methods-28-10b981?labelColor=18181b">
   <img alt="Windows 10 & 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-f4f4f5?labelColor=18181b">
   <img alt="macOS arm64 & x64" src="https://img.shields.io/badge/macOS-arm64%20%7C%20x64-f4f4f5?labelColor=18181b">
   <img alt="Linux x64" src="https://img.shields.io/badge/Linux-x86__64-f4f4f5?labelColor=18181b">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-f4f4f5?labelColor=18181b">
 </p>
+
+## What's New in v0.2.0 — `Platinum+` Tab (Windows)
+
+Cleany now includes a dedicated second tab (**`Platinum+`**) right next to **`Cleaner`** in the title bar, bringing together **only** the two core Platinum+ features with high-contrast **Pink** (selected) and **Yellow** (unselected) tabs:
+
+### 1. Platinum+ Optimizer (`SELECT MODE`)
+- **`[1] Quick Optimization` (Recommended)** — Automatic setup for less experienced users. Prompts for confirmation before launching elevated PowerShell directly into Quick Optimization (creates a System Restore Point before applying tweaks and auto-reboots when finished).
+- **`[2] Advanced Mode`** — Maximum control and flexibility for experts. Launches the interactive Advanced Mode wizard directly in elevated PowerShell.
+- Runs from an **offline embedded copy** of `platinum.ps1` bundled inside `Cleany.exe` (no remote `irm ... | iex` fetch required at runtime).
+
+### 2. Platinum Cleaner (`Run PlatinumCleaner Now`)
+- Displays live status: `Installed (Standard / FiveM / Paused / Not Installed)`, **`Last User Run`**, **`Last System Run`**, **`Cleaner Task`**, and **`StoreGuard Task`**.
+- **`[1] Execute PlatinumCleaner & StoreGuard Now`** forces an immediate execution of `PlatinumCleaner.ps1` (ignoring the 20-hour cooldown) and triggers the `\Platinum_StoreWuAutoStop` / `PlatinumStoreGuard` SYSTEM task without waiting for the next logon or reboot.
+- Built-in real-time **Activity Log** right inside Cleany.
 
 ## Three Operating Systems Supported
 

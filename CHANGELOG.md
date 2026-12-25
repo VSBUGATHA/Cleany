@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.0
+
+- **New `Platinum+` Tab (Windows).** Added a dedicated second tab in the top navigation bar (`Cleaner` | `Platinum+`) with **Pink** (selected) and **Yellow** (unselected) high-contrast tab indicators, keeping the original `Cleany` disk & memory cleaner completely intact.
+- **Platinum+ Optimizer (Select Mode).** Integrated offline embedded **Platinum+ Optimizer v10.0** with two launch modes:
+  - **`[1] Quick Optimization` (Recommended):** Automatic setup for less experienced users. Prompts for confirmation (Administrator elevation, System Restore Point, auto-reboot warning) and launches elevated PowerShell directly into Quick Optimization.
+  - **`[2] Advanced Mode`:** Maximum control and flexibility for experts. Opens the interactive Platinum+ Advanced Mode wizard directly in elevated PowerShell.
+- **Platinum Cleaner (`Run PlatinumCleaner Now`).** Live status viewer and one-click execution directly inside Cleany:
+  - Shows live deployment status (`Installed (Standard / FiveM)`, `Paused`, or `Not Installed`), `Last User Run`, `Last System Run`, `Cleaner Task`, and `StoreGuard Task`.
+  - **`[1] Execute PlatinumCleaner & StoreGuard Now`** clears the 20-hour cooldown (`last_run.txt`), runs `PlatinumCleaner.ps1`, clears `sys_clean.txt`, triggers the `\Platinum_StoreWuAutoStop` SYSTEM task (or falls back to `PlatinumStoreGuard.ps1`), and displays real-time activity logs inside the app.
+- **Offline Embedded Script.** Bundled `platinum.ps1` compressed as an offline embedded resource (`Cleany.platinum.ps1.gz`) so both Optimizer modes work without fetching remote scripts at runtime.
+- **Title Bar Layout Fix.** Switched the header to a clean 3-column grid so the `ADMIN` badge never clips or overlaps the tab switcher.
+
 ## 0.1.5
 
 - **Hibernation file.** Priexo now shows the hidden `hiberfil.sys`, often 6–16 GB, and can turn hibernation off through Windows' own `powercfg` with one admin prompt. Fast Startup turns off with it, and you can turn it back on from Settings at any time.
